@@ -41,18 +41,13 @@ function loggedIn(req, res, next) {
   }
 }
 
-/* User profile */
-router.get('/profile', loggedIn, function(req, res) {
-  res.sendFile(path.join(__dirname, '..', 'public', 'profile.html'));
-});
 
 /* Check if user is not logged in */
 function notLoggedIn(req, res, next) {
   if (!req.user) {
     next();
   } else {
-    let prefer = req.user.prefer;
-    res.redirect('/users/profile?name=' + encodeURIComponent(prefer));
+    res.redirect('/music.html');
   }
 }
 
@@ -69,15 +64,14 @@ router.post('/login',
   function(req, res) {
     let prefer = req.user.prefer;
     console.log("Preferred Name:", prefer);
-    res.redirect('/users/profile?name=' + encodeURIComponent(prefer));
+    res.redirect('/music.html');
   }
 );
 
 /* Signup page */
 router.get('/signup', function(req, res) {
   if (req.user) {
-    let prefer = req.user.prefer;
-    return res.redirect('/users/profile?name=' + encodeURIComponent(prefer));
+    return res.redirect('/');
   }
 
   res.sendFile(path.join(__dirname, '..', 'public', 'signup.html'));

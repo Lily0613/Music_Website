@@ -1,10 +1,8 @@
 <html>
 <head>
   <title>Express</title>
-  <link rel="stylesheet" href="/stylesheets/style.css">
-  <link rel='stylesheet' href='/stylesheets/login.css' />
-
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" >
+<link rel='stylesheet' href='/stylesheets/login.css' />
 
   <script type="importmap">
       {
@@ -23,7 +21,7 @@
 
 <body>
   <nav class="menu">
-		<ul><a href="/">Back to Home</a></ul>
+		<ul><a href="/" style="color:#e0aaff">Back to Home</a></ul>
   </nav>
   <main class="text-center">
     <!-- localhost:3000/users/login -->
@@ -31,17 +29,17 @@
       <div id="message">
         <!-- This element's contents will be replaced with your component. -->
       </div>
-      <h1 class="h3 mb-3 font-weight-normal">Sign in</h1>
+      <h1 class="h3 mb-3 font-weight-normal" style="color:#e0aaff">Sign in</h1>
       <input class="form-control" type="text" name="username" placeholder="User name or email address" required autofocus>
       <input class="form-control" type="password" name="password" id="password" placeholder="Password" required>
 
-      <div class="checkbox mb-3">
+      <div class="checkbox mb-3" style="color:#e0aaff">
         <label><input type="checkbox" onclick="showPassword()"> Show password</label>
       </div>
-      <button class="btn btn-lg btn-primary btn-block" type="submit">Sign in</button>
+      <button class="btn btn-lg btn-primary btn-block" type="submit" style="color:white; background-color:#e0aaff">Sign in</button>
 
-      <div style="margin-top:15px ; border-top: 1px solid #888; padding-top:15px" >
-        Don't have an account! <a href="signup" >Sign Up Here</a>
+      <div style="margin-top:15px ; border-top: 1px solid #888; padding-top:15px; color:#e0aaff" >
+        Don't have an account! <a href="signup" style="color:#e0aaff">Sign Up Here</a>
       </div>
     </form>
     </main>
