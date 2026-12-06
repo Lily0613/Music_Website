@@ -136,15 +136,33 @@ button:hover {
 }
 
 /* Individual song cards */
+/* Individual song cards */
 .song {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    display: flex;
     align-items: center;
+    gap: 20px;
     background: rgba(255, 255, 255, 0.08);
     border: 2px solid rgba(255, 255, 255, 0.1);
     border-radius: 25px;
-    padding: 18px 25px;
+    padding: 15px 25px;
     margin-bottom: 14px;
+}
+
+/* Album covers */
+.album-cover {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+/* Song information */
+.song-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
 }
 
 .song:hover {
@@ -153,18 +171,38 @@ button:hover {
 }
 
 /* Song title */
+/* Song title */
 .song h3 {
-    min-height: 50px;
-    margin-bottom: 10px;
+    margin: 0 0 8px 0;
+    min-height: auto;
+    text-align: left;
+    color: #e0aaff;
 }
 
 /* Artist and genre */
-.song p:first-of-type {
-    text-align: center;
+.song p {
+    margin: 4px 0;
+    text-align: left !important;
+    color: #d5cce8;
 }
 
 .song p:last-of-type {
     text-align: right;
+}
+
+/* Play button */
+.play-button {
+    margin-left: auto;
+    font-size: 25px;
+    color: #e0aaff;
+    cursor: pointer;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.play-button:hover {
+    color: #ff8fab;
+    transform: scale(1.2);
 }
 
 /* Mobile responsiveness */
@@ -187,6 +225,12 @@ button:hover {
     }
 
     .song {
-        padding: 15px;
+    gap: 12px;
+    padding: 12px;
+    }
+
+    .album-cover {
+    width: 70px;
+    height: 70px;
     }
 }
