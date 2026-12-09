@@ -25,7 +25,7 @@
 25, Angry, Better Than Revenge, Taylor Swift, Pop-Rock, 'speak_now.jpg', '2ythurkTtSiyfK7GprJoFW'
 26, Angry, What the Hell, Avril Lavigne, Pop-Punk, 'what_the_hell.jpg', '2z4U9d5OAA4YLNXoCgioxo'
 27, Angry, So What, P!nk, Pop-Rock, 'so_what.jpg', '0JiY190vktuhSGN6aqJdrt'
-28, Angry, Forget Her, Jeff Buckley, Alternative Rock, 'jeff_buckley.jpg'. '6UuVONmxXwTKN1ISepuAoQ'
+28, Angry, Forget Her, Jeff Buckley, Alternative Rock, 'jeff_buckley.jpg', '6UuVONmxXwTKN1ISepuAoQ'
 29, Angry, Torn, Creed, Post-Grunge, 'torn.jpg', '3DzACnzaSuuMseZqqTFfNy'
 30, Angry, Picture to Burn, Taylor Swift, Country, 'picture_to_burn.jpg', '32mVHdy0bi1XKgr0ajsBlG'
 31, Relaxed, Only Time, Enya, Celtic, 'only_time.jpg', '6FLwmdmW77N1Pxb1aWsZmO'

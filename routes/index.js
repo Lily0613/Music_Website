@@ -31,7 +31,7 @@ router.get('/songs/:mood', async function(req, res, next) {
     // Gets the mood from the URL parameter and removes extra whitespace
     const mood = req.params.mood.trim();
 
-    // Queries the database to find all songs that match the requested mood
+    // Retrieves data from the database to find all songs that match the requested mood
     const result = await client.query(
       'SELECT * FROM songs WHERE TRIM(mood) ILIKE $1',
       [mood]
