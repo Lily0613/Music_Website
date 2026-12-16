@@ -47,7 +47,7 @@ function notLoggedIn(req, res, next) {
   if (!req.user) {
     next();
   } else {
-    res.redirect('/music.html');
+    res.redirect('/music');
   }
 }
 
@@ -64,7 +64,7 @@ router.post('/login',
   function(req, res) {
     let prefer = req.user.prefer;
     console.log("Preferred Name:", prefer);
-    res.redirect('/music.html');
+    res.redirect('/music');
   }
 );
 
